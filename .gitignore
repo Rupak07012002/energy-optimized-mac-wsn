@@ -1,0 +1,50 @@
+# NS-2 simulation output files
+simulation/output/
+*.tr
+*.nam
+*.out
+*.log
+
+# Temporary Word/Office lock files
+~$*
+*.tmp
+~WRL*.tmp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Plots output (generated, not tracked)
+results/*.png
+results/*.pdf
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.nfs*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# NS-2 compiled binaries (don't commit these)
+ns-allinone-*/
